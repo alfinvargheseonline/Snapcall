@@ -1,0 +1,4 @@
+{"question": "Is the customer asking for a refund?", "options": ["yes", "no"], "evidence": "I was charged twice for my order. Please send my money back.", "expected": "yes"}
+{"question": "Is the customer asking for a refund?", "options": ["yes", "no"], "evidence": "How do I change the delivery address on my order?", "expected": "no"}
+{"question": "Which team should handle this ticket?", "options": {"billing": "payments, invoices and charges", "technical": "errors, bugs and outages", "account": "login, password and profile changes"}, "evidence": "The app crashes every time I open the settings page.", "expected": "technical"}
+{"question": "Which team should handle this ticket?", "options": {"billing": "payments, invoices and charges", "technical": "errors, bugs and outages", "account": "login, password and profile changes"}, "evidence": "I forgot my password and the reset email never arrives.", "expected": "account"}
